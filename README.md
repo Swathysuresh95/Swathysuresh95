@@ -3,7 +3,7 @@
 **Environmental Engineer · Geospatial Researcher**  
 Earth Observation | Hydroclimatology | Water Security | Climate Resilience
 
-[Research portfolio](https://swathy-suresh-portfolio.cabledmulberry32.chatgpt.site/) · [LinkedIn](https://www.linkedin.com/in/swathy-suresh-8179b0165/)
+[Research portfolio](https://swathy-suresh-portfolio.web.app/) · [LinkedIn](https://www.linkedin.com/in/swathy-suresh-8179b0165/)
 
 ## Research focus
 
