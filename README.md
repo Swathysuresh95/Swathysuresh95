@@ -1,16 +1,38 @@
-## Hi there 👋
+# Swathy Suresh
 
-<!--
-**Swathysuresh95/Swathysuresh95** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Environmental Engineer · Geospatial Researcher**  
+Earth Observation | Hydroclimatology | Water Security | Climate Resilience
 
-Here are some ideas to get you started:
+[Research portfolio](https://swathy-suresh-portfolio.cabledmulberry32.chatgpt.site/) · [LinkedIn](https://www.linkedin.com/in/swathy-suresh-8179b0165/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Research focus
+
+I am pursuing an M.Sc. in Remote Sensing and Geoinformatics at Karlsruhe Institute of Technology (KIT), following an M.Sc. in Sanitation Science, Technology and Management at BITS Pilani and a B.Tech. in Civil Engineering. My interests lie at the intersection of Earth observation, water security and environmental engineering, with a particular focus on SDG 6, climate resilience and circular economy.
+
+## Selected projects
+
+| Research / application | Focus | Status |
+| --- | --- | --- |
+| GNSS-derived precipitable water vapour and ENSO in Ecuador | Atmospheric moisture variability and hydroclimatology | Master's thesis, ongoing |
+| GNSS-IR for soil moisture monitoring | Reflected GNSS signals and soil-moisture variability | Research, ongoing |
+| LiDAR / DEM building change detection | Multi-temporal elevation models and OpenStreetMap | KIT project, 2026 |
+| GRACE and GRACE-FO groundwater variability | Terrestrial water storage, GLDAS and hydrological time series | KIT project, 2025 |
+| [AquaRoute Karlsruhe](https://github.com/Swathysuresh95/aqua-route) | Mobile GIS for hydration and blue-space wellness walks | [Live app](https://aquaroute-karlsruhe.web.app/) |
+| AR visualisation of MDG / SDG outcomes | Interactive visualisation of sustainable development indicators | KIT project, 2026 |
+
+## Technical toolkit
+
+- **Programming and analysis:** Python, MATLAB, time-series analysis, statistical analysis, GeoAI
+- **Geospatial:** QGIS, GIS, remote sensing, satellite data analysis, GNSS, LiDAR, DEMs, OpenStreetMap
+- **Applications:** Flutter / Dart, web GIS, A-Frame, AR.js
+- **Environmental engineering:** water and sanitation, hydrology, wastewater treatment, life-cycle assessment, circular economy
+
+## Publication
+
+Suresh, S., Sharma, P., Yaragal, R. R., & Mutnuri, S. (2023). *Study on effectiveness of intervention of a vertical flow constructed wetland in between septic tank and soak pit for the treatment of septic tank effluent.* Nature Environment and Pollution Technology, 22(1), 489–496. [DOI: 10.46488/NEPT.2023.v22i01.047](https://doi.org/10.46488/NEPT.2023.v22i01.047)
+
+## Collaboration interests
+
+Earth observation and water resources, environmental monitoring, climate adaptation, research engineering and interdisciplinary work advancing SDG 6.
+
+> This profile presents selected public project summaries. Unpublished research results, datasets and restricted source materials are not shared here.
