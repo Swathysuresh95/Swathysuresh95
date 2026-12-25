@@ -18,6 +18,7 @@ I am pursuing an M.Sc. in Remote Sensing and Geoinformatics at Karlsruhe Institu
 | [LiDAR / DEM building change detection](https://github.com/Swathysuresh95/earth-observation-research#3-lidar-building-change-detection) | Multi-temporal elevation models and OpenStreetMap | KIT project, 2026 |
 | [GRACE and GRACE-FO groundwater variability](https://github.com/Swathysuresh95/earth-observation-research#4-grace-groundwater-variability) | Terrestrial water storage, GLDAS and hydrological time series | KIT project, 2025 |
 | [AquaRoute Karlsruhe](https://github.com/Swathysuresh95/aqua-route) | Mobile GIS for hydration and blue-space wellness walks | [Live app](https://aquaroute-karlsruhe.web.app/) |
+| [AquaRoute Germany](https://aquaroute-germany.web.app/) | AI-assisted nationwide web GIS extension; mapped water access, green/blue spaces and a Karlsruhe experimental climate and walking pilot | [Live app](https://aquaroute-germany.web.app/) |
 | AR visualisation of MDG / SDG outcomes | Interactive visualisation of sustainable development indicators | KIT project, 2026 |
 
 Explore the [Earth observation research case studies](https://github.com/Swathysuresh95/earth-observation-research) and [CO₂ emissions 3D / AR prototype](https://github.com/Swathysuresh95/AR_WEB_CO2).
