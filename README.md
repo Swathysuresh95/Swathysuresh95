@@ -13,12 +13,14 @@ I am pursuing an M.Sc. in Remote Sensing and Geoinformatics at Karlsruhe Institu
 
 | Research / application | Focus | Status |
 | --- | --- | --- |
-| GNSS-derived precipitable water vapour and ENSO in Ecuador | Atmospheric moisture variability and hydroclimatology | Master's thesis, ongoing |
-| GNSS-IR for soil moisture monitoring | Reflected GNSS signals and soil-moisture variability | Research, ongoing |
-| LiDAR / DEM building change detection | Multi-temporal elevation models and OpenStreetMap | KIT project, 2026 |
-| GRACE and GRACE-FO groundwater variability | Terrestrial water storage, GLDAS and hydrological time series | KIT project, 2025 |
+| [GNSS-derived precipitable water vapour and ENSO in Ecuador](https://github.com/Swathysuresh95/earth-observation-research#1-gnss-pwv-and-enso-in-ecuador) | Atmospheric moisture variability and hydroclimatology | Master's thesis, ongoing |
+| [GNSS-IR for soil moisture monitoring](https://github.com/Swathysuresh95/earth-observation-research#2-gnss-ir-soil-moisture) | Reflected GNSS signals and soil-moisture variability | Research, ongoing |
+| [LiDAR / DEM building change detection](https://github.com/Swathysuresh95/earth-observation-research#3-lidar-building-change-detection) | Multi-temporal elevation models and OpenStreetMap | KIT project, 2026 |
+| [GRACE and GRACE-FO groundwater variability](https://github.com/Swathysuresh95/earth-observation-research#4-grace-groundwater-variability) | Terrestrial water storage, GLDAS and hydrological time series | KIT project, 2025 |
 | [AquaRoute Karlsruhe](https://github.com/Swathysuresh95/aqua-route) | Mobile GIS for hydration and blue-space wellness walks | [Live app](https://aquaroute-karlsruhe.web.app/) |
 | AR visualisation of MDG / SDG outcomes | Interactive visualisation of sustainable development indicators | KIT project, 2026 |
+
+Explore the [Earth observation research case studies](https://github.com/Swathysuresh95/earth-observation-research) and [CO₂ emissions 3D / AR prototype](https://github.com/Swathysuresh95/AR_WEB_CO2).
 
 ## Technical toolkit
 
